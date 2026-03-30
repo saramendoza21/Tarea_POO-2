@@ -1,0 +1,10 @@
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/bin/Debug/net10.0/Tarea_POO-2
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/bin/Debug/net10.0/Tarea_POO-2.dll
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/bin/Debug/net10.0/Tarea_POO-2.pdb
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/Tarea_POO-2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/Tarea_POO-2.AssemblyInfoInputs.cache
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/Tarea_POO-2.AssemblyInfo.cs
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/Tarea_POO-2.csproj.CoreCompileInputs.cache
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/Tarea_POO-2.dll
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/refint/Tarea_POO-2.dll
+/Users/saramendoza/Desktop/GitHub/Tareas Programación II/1-Tarea_POO-2/Tarea_POO-2/Tarea_POO-2/obj/Debug/net10.0/Tarea_POO-2.pdb
